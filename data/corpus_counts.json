@@ -1,0 +1,172 @@
+{
+ "kind": {
+  "empirical": 266,
+  "theorem": 240,
+  "position": 108,
+  "survey": 81,
+  "system": 70,
+  "model": 69,
+  "report": 68,
+  "benchmark": 40,
+  "book": 7
+ },
+ "limit": {
+  "evaluation": 187,
+  "compute": 108,
+  "feedback": 106,
+  "data": 84,
+  "optimization": 69,
+  "safety": 65,
+  "architecture": 61,
+  "social": 60,
+  "none": 59,
+  "computability": 52,
+  "information": 50,
+  "physical": 48
+ },
+ "stance": {
+  "limit": 476,
+  "neutral": 262,
+  "counter": 211
+ },
+ "read": {
+  "full": 567,
+  "abstract": 327,
+  "snippet": 55
+ },
+ "year": {
+  "2026": 426,
+  "2025": 185,
+  "2024": 95,
+  "2023": 37,
+  "2022": 21,
+  "2016": 17,
+  "2020": 16,
+  "2021": 13,
+  "2015": 13,
+  "2018": 11,
+  "2019": 10,
+  "2014": 10,
+  "2017": 9,
+  "2012": 9,
+  "2010": 6,
+  "2011": 5,
+  "2007": 5,
+  "2013": 4,
+  "2001": 4,
+  "2009": 3,
+  "2004": 3,
+  "2002": 3,
+  "1993": 3,
+  "2008": 2,
+  "2006": 2,
+  "2005": 2,
+  "2003": 2,
+  "2000": 2,
+  "1999": 2,
+  "1998": 2,
+  "1997": 2,
+  "1991": 2,
+  "1989": 2,
+  "1965": 2,
+  "1962": 2,
+  "1996": 1,
+  "1995": 1,
+  "1992": 1,
+  "1985": 1,
+  "1983": 1,
+  "1981": 1,
+  "1978": 1,
+  "1973": 1,
+  "1967": 1,
+  "1966": 1,
+  "1963": 1,
+  "1961": 1,
+  "1960": 1,
+  "1956": 1,
+  "1955": 1,
+  "1953": 1,
+  "1939": 1
+ },
+ "raw": 1191,
+ "distinct": 949,
+ "cited_keys": 347,
+ "cited_found": 347,
+ "per_topic": {
+  "Surveys and history": 112,
+  "Formal limits": 135,
+  "Information and data": 102,
+  "Feedback and optimization": 123,
+  "Implemented systems": 131,
+  "Compute and physics": 108,
+  "Evaluation": 121,
+  "Safety and views": 105,
+  "Architecture and domains": 147,
+  "Human knowledge": 107
+ },
+ "limit_by_read": {
+  "evaluation": {
+   "full": 114,
+   "abstract": 71,
+   "snippet": 2
+  },
+  "compute": {
+   "abstract": 30,
+   "full": 69,
+   "snippet": 9
+  },
+  "feedback": {
+   "abstract": 37,
+   "full": 66,
+   "snippet": 3
+  },
+  "data": {
+   "snippet": 8,
+   "full": 45,
+   "abstract": 31
+  },
+  "optimization": {
+   "abstract": 20,
+   "full": 48,
+   "snippet": 1
+  },
+  "safety": {
+   "abstract": 26,
+   "full": 35,
+   "snippet": 4
+  },
+  "architecture": {
+   "full": 33,
+   "abstract": 25,
+   "snippet": 3
+  },
+  "social": {
+   "full": 33,
+   "abstract": 21,
+   "snippet": 6
+  },
+  "none": {
+   "abstract": 28,
+   "full": 28,
+   "snippet": 3
+  },
+  "computability": {
+   "full": 31,
+   "abstract": 15,
+   "snippet": 6
+  },
+  "information": {
+   "full": 35,
+   "abstract": 10,
+   "snippet": 5
+  },
+  "physical": {
+   "abstract": 13,
+   "full": 30,
+   "snippet": 5
+  }
+ },
+ "cited_by_read": {
+  "full": 347
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "Values reported by the cited works and used in Figs. 5 to 9. Keys refer to references.bib.",
+ "_sources": {"rounds": "R-Zero: huang2025zero (Table 6, Qwen3-4B, mean mathematics accuracy, base model and rounds 1 to 4); ATRI: wang2026updating (Table 2, Vanilla loop, Qwen3-4B, MATH pass@1, rounds 2, 3, 4, 8, and 15); GRSP: duan2026making (Table 1, Qwen3-8B, rounds 0, 5 and 23)",
+  "selection": "MATH: brown2024monkeys; AppWorld: zhang2026solver", "distances": "calculated from the baselines in code/check_numbers.py and Appendix B of the survey; CMOS: ho2023limits", "accepted_changes": "scrivens2026information", "oversight": "engels2025scaling",
+  "pooled": "garridomerchan2026recursive (pooled log odds and 95% confidence intervals)", "omega": "dupont2026improving, ambainis2015fast, dogan2026tensor"},
+ "rounds": {"R-Zero": [[0, 1, 2, 3, 4], [42.57, 48.06, 48.44, 49.12, 46.52]], "ATRI": [[2, 3, 4, 8, 15], [41.58, 42.30, 42.99, 38.28, 28.93]], "GRSP": [[0, 5, 23], [45.83, 62.80, 66.00]]},
+ "selection": {"covered": [98.44, 39.0, 57.6], "selected": [41.0, 30.3, 33.8]},
+ "distances": [["World energy use", 2.8, 2.8, "power"], ["CMOS efficiency", 2.3, 3.7, "efficiency"], ["Landauer limit (300 K)", 6.0, 7.5, "efficiency"], ["Sunlight on Earth", 6.8, 6.8, "power"], ["Full output of the Sun", 16.1, 16.1, "power"]],
+ "accepted_changes": [87, 500000],
+ "oversight": {"Debate": 51.7, "Mafia": 13.5, "Backdoor code": 10.0, "Wargames": 9.4},
+ "pooled": {"mean": [0.23, 0.30, 0.33, 0.36], "low": [0.14, 0.20, 0.18, 0.18], "high": [0.32, 0.40, 0.49, 0.53]},
+ "omega": [["before", 2.371339], ["after optimization", 2.371177], ["barrier", 2.3078], ["after change of method", 2.25]]
+}

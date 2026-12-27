@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite this repository."
+title: "Limits of recursive self-improvement: data and code"
+abstract: "Classified literature records, numerical checks, and figure code for the survey \"On the Limits of Recursive Self-Improvement in Large Language Models\"."
+type: dataset
+authors:
+  - family-names: Dong
+    given-names: Yushun
+    affiliation: Florida State University
+repository-code: "https://github.com/yushundong/Limits-of-RSI"
+license:
+  - MIT
+  - CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-27
+keywords:
+  - recursive self-improvement
+  - large language models
+  - self-evolving agents
+  - limits of learning
+  - verification
+  - scalable oversight
